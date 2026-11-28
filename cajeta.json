@@ -13,7 +13,7 @@
 
     "details": {
         "name":               "dev.cajeta.http",
-        "version":            "0.9.1",
+        "version":            "0.9.2",
         "description":        "cajeta-http — HTTP/1.1·2 + WebSocket + SSE client/server over cajeta.io.net",
         "license":            "Apache-2.0",
         "authors":            ["Julian Klappenbach"],
@@ -116,8 +116,8 @@
         // out of the lookup, which is the path CI takes.
         // 0.8.7 is the v0.39.0 rebuild.
         "dependencies": {
-            "dev.cajeta.codec": "0.8.7",
-            "dev.cajeta.crypto": "0.1.0"
+            "dev.cajeta.codec": "0.9.2",
+            "dev.cajeta.crypto": "0.2.1"
         },
 
         // Empty: the suite is a self-checking binary under test/src, not a
